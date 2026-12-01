@@ -1,5 +1,3 @@
-<div align="center">
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=240&section=header&text=FuturePathX&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Career%20Path%20Recommender%20%26%20Integrated%20Resume%20Builder&descAlignY=58&descSize=20" width="100%" alt="FuturePathX banner" />
 
 <a href="https://futurepathx-career-recommender.onrender.com">
