@@ -1,5 +1,3 @@
-type=waving&color=gradient&customColorList=12,14,18,24&height=240&section=header&text=FuturePathX&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Career%20Path%20Recommender%20%26%20Integrated%20Resume%20Builder&descAlignY=58&descSize=20" width="100%" alt="FuturePathX banner" />
-
 <a href="https://futurepathx-career-recommender.onrender.com">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00F5A0&center=true&vCenter=true&width=780&height=55&lines=Discover+the+career+that+fits+you+%F0%9F%8E%AF;Find+your+skill+gaps+instantly+%F0%9F%93%88;Generate+an+ATS-ready+resume+in+seconds+%F0%9F%93%84;From+%22What+should+I+become%3F%22+to+%22Hired%21%22+%F0%9F%9A%80" alt="Typing animation" />
 </a>
